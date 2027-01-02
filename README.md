@@ -2,7 +2,7 @@
 
 **Google Ads Waste Detector — N-Gram Audit Engine**
 
-[![CI](https://github.com/hamids-ai-automations/adwaste-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/hamids-ai-automations/adwaste-intelligence/actions/workflows/ci.yml)
+[![CI](https://github.com/hamidspace/adwaste-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/hamidspace/adwaste-intelligence/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-059669?logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![Streamlit 1.67+](https://img.shields.io/badge/streamlit-1.67%2B-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0F172A)](LICENSE)
@@ -21,7 +21,7 @@
 
 | | |
 |---|---|
-| **Repository** | [hamids-ai-automations/adwaste-intelligence](https://github.com/hamids-ai-automations/adwaste-intelligence) — public |
+| **Repository** | [hamids-ai-automations/adwaste-intelligence](https://github.com/hamidspace/adwaste-intelligence) — public |
 | **CI** | `.github/workflows/ci.yml` runs `ruff check`, `pytest` (with `src/` coverage), headless `AppTest` smoke (`scripts/smoke_pages.py`), committed-secrets guard, `pip-audit`, and `gitleaks` across Python 3.11 & 3.12 |
 | **Hosted demo** | Target URL: `https://adwaste-intelligence.streamlit.app` — **pending Streamlit Community Cloud interactive OAuth link** (see [Deployment status](DEPLOYMENT_STATUS.md) and [Deploy on Streamlit Community Cloud](#deploy-on-streamlit-community-cloud)) |
 | **Local run** | Fully verified with demo mode ($37,297.43 spend, 18.5% flagged waste, $81.2k projected annual savings) and messy Google Ads CSV/XLSX ingestion |
@@ -216,7 +216,7 @@ The **Priority Score (0–100)** scales flagged rows relative to the highest was
 **Muhammad Hamid** — AI Automation Engineer · Google Ads Waste Elimination · Python & Streamlit Developer
 
 - Portfolio: [marvis.web.app](https://marvis.web.app/)
-- GitHub: [github.com/hamids-ai-automations](https://github.com/hamids-ai-automations)
+- GitHub: [github.com/hamidspace](https://github.com/hamidspace)
 - WhatsApp (free 15-minute account waste audit): [wa.me/923167417135](https://wa.me/923167417135)
 
 ---
