@@ -86,7 +86,7 @@ Captured from a local run (`streamlit run app.py`, headless Chromium 1600px wide
 Requirements: **Python 3.11+**
 
 ```bash
-git clone https://github.com/hamids-ai-automations/adwaste-intelligence.git
+git clone https://github.com/hamidspace/adwaste-intelligence.git
 cd adwaste-intelligence
 
 python -m venv .venv
